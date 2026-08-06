@@ -1,0 +1,50 @@
+# Change Log:
+# -----------------------------------------------------------
+# 06 July 26 Creation of txt file for word search - should show words on a array in a 4 by 4 grid essentially
+# 13 July 26 Added 50 Words to the word Search words txt file 
+
+VOLLEYBALL
+BEACH
+HOTEL
+FESTIVAL
+CHALK
+CARTOON
+SALON
+SUNBURN
+TROUSERS
+TICKET
+SEASHELL
+STAR
+BOAT
+POOL
+SAND
+SUN
+SWIM
+TRIP
+AUGUST
+BIKING
+BONFIRES
+FAMILY
+FRIENDS
+PUZZLES
+READING
+RELAX
+SPORTS
+PICNICS
+STRAWBERRIES
+WATERMELON
+CAMPING
+BARBECUE
+BOOKS
+MEMORIES
+TRAVELING
+VACATION
+HOTDOGS
+BALLOON
+GOGGLES
+LAKE
+LEMONADE
+KITE
+ADVENTURE
+GARDEN
+HUMID
